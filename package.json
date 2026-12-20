@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-spork",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "More tools than you can shake a fork or spoon at. Official n8n node for Spork: screenshots, URL to Markdown/JSON, HTML to PDF, background removal, image transforms, audio transcription, and image generation.",
   "keywords": [
     "n8n-community-node-package",
