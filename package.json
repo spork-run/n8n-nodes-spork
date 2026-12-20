@@ -1,0 +1,58 @@
+{
+  "name": "n8n-nodes-spork",
+  "version": "0.1.0",
+  "description": "More tools than you can shake a fork or spoon at. Official n8n node for Spork: screenshots, URL to Markdown/JSON, HTML to PDF, background removal, image transforms, audio transcription, and image generation.",
+  "keywords": [
+    "n8n-community-node-package",
+    "spork",
+    "screenshot",
+    "pdf",
+    "markdown",
+    "json-extraction",
+    "background-removal",
+    "image-transform",
+    "transcription",
+    "image-generation"
+  ],
+  "license": "MIT",
+  "homepage": "https://spork.run/automations/n8n",
+  "author": {
+    "name": "Family Media LLC",
+    "email": "support@spork.run",
+    "url": "https://spork.run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/spork-run/n8n-nodes-spork.git"
+  },
+  "main": "index.js",
+  "scripts": {
+    "build": "n8n-node build",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "prepublishOnly": "npm run build && npm run lint"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/SporkApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Spork/Spork.node.js"
+    ]
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "^1.6.5",
+    "eslint": "^9.29.0",
+    "n8n-workflow": "*",
+    "typescript": "^5.8.0"
+  }
+}
