@@ -30,7 +30,7 @@ n8n-nodes-spork
 
 ## Credentials
 
-1. Sign up free at [spork.run](https://spork.run) (100 free trial credits, no card required).
+1. Sign up free at [spork.run](https://spork.run) (1,000 free trial credits, no card required).
 2. Create a scoped API key at [spork.run/app/keys](https://spork.run/app/keys) (optionally restricted to specific tools and daily credit caps).
 3. Add a **Spork API** credential in n8n and paste your `spork_live_...` key.
 
