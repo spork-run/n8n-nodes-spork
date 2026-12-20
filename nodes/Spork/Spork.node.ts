@@ -340,7 +340,6 @@ export class Spork implements INodeType {
 						options: [
 							{ name: 'Desktop', value: 'desktop' },
 							{ name: 'Mobile', value: 'mobile' },
-							{ name: 'OG Image (1200x630)', value: 'og' },
 							{ name: 'Tablet', value: 'tablet' },
 						],
 						default: 'desktop',

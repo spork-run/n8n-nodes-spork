@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-spork",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "More tools than you can shake a fork or spoon at. Official n8n node for Spork: screenshots, URL to Markdown/JSON, HTML to PDF, background removal, image transforms, audio transcription, and image generation.",
   "keywords": [
     "n8n-community-node-package",
@@ -31,7 +31,8 @@
     "dev": "n8n-node dev",
     "lint": "n8n-node lint",
     "lint:fix": "n8n-node lint --fix",
-    "prepublishOnly": "npm run build && npm run lint"
+    "test": "node --test test/contract.test.mjs",
+    "prepublishOnly": "npm run build && npm run lint && npm test"
   },
   "files": [
     "dist"
